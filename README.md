@@ -55,15 +55,17 @@ If Hammerspoon isn't installed, the extension shows a toast with a one-click lin
 
 ## Preferences
 
-| Preference                    | Default | What it does                                          |
-| ----------------------------- | ------- | ----------------------------------------------------- |
-| Cascade Offset (px)           | 36      | Pixels between each window's top-left corner.         |
-| Left Inset (px)               | 40      | First window's distance from the left of the screen.  |
-| Top Inset (px)                | 60      | First window's distance from the top of the screen.   |
-| Right Margin (px)             | 20      | Empty space to the right of the last window.          |
-| Bottom Margin (px)            | 40      | Empty space below the last window.                    |
-| Minimum Window Width (px)     | 600     | Floor for the computed window width.                  |
-| Minimum Window Height (px)    | 400     | Floor for the computed window height.                 |
+All values are in pixels.
+
+| Preference            | Default | What it does                                          |
+| --------------------- | ------- | ----------------------------------------------------- |
+| Cascade Offset        | 36      | Pixels between each window's top-left corner.         |
+| Left Inset            | 40      | First window's distance from the left of the screen.  |
+| Top Inset             | 60      | First window's distance from the top of the screen.   |
+| Right Margin          | 20      | Empty space to the right of the last window.          |
+| Bottom Margin         | 40      | Empty space below the last window.                    |
+| Minimum Window Width  | 600     | Floor for the computed window width.                  |
+| Minimum Window Height | 400     | Floor for the computed window height.                 |
 
 Preferences are passed to the Hammerspoon script via URL query parameters every time the command runs, so changes take effect immediately — no Hammerspoon reload required.
 
