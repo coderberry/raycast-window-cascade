@@ -8,19 +8,19 @@
 /* eslint-disable @typescript-eslint/ban-types */
 
 type ExtensionPreferences = {
-  /** Cascade Offset (px) - Pixels between each window's top-left corner. */
+  /** Cascade Offset - Pixels between each window's top-left corner. */
   "cascadeOffset": string,
-  /** Left Inset (px) - Distance from the left edge of the screen to the first window. */
+  /** Left Inset - Pixels from the left edge of the screen to the first window. */
   "startX": string,
-  /** Top Inset (px) - Distance from the top of the screen to the first window. */
+  /** Top Inset - Pixels from the top of the screen to the first window. */
   "startY": string,
-  /** Right Margin (px) - Empty space kept to the right of the last window. */
+  /** Right Margin - Pixels of empty space kept to the right of the last window. */
   "rightMargin": string,
-  /** Bottom Margin (px) - Empty space kept below the last window. */
+  /** Bottom Margin - Pixels of empty space kept below the last window. */
   "bottomMargin": string,
-  /** Minimum Window Width (px) - Each window will be at least this wide. */
+  /** Minimum Window Width - Each window will be at least this many pixels wide. */
   "minWidth": string,
-  /** Minimum Window Height (px) - Each window will be at least this tall. */
+  /** Minimum Window Height - Each window will be at least this many pixels tall. */
   "minHeight": string
 }
 
