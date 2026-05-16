@@ -1,0 +1,101 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "cascade-windows",
+  "title": "Cascade Windows",
+  "description": "Cascade visible macOS windows so every corner stays clickable. Powered by Hammerspoon.",
+  "icon": "extension-icon.png",
+  "author": "coderberry",
+  "categories": ["Productivity", "System"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "cascade-windows",
+      "title": "Cascade Windows",
+      "subtitle": "Window Cascade",
+      "description": "Cascade visible windows so every corner stays clickable.",
+      "mode": "no-view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "cascadeOffset",
+      "title": "Cascade Offset (px)",
+      "description": "Pixels between each window's top-left corner.",
+      "type": "textfield",
+      "required": false,
+      "default": "36"
+    },
+    {
+      "name": "startX",
+      "title": "Left Inset (px)",
+      "description": "Distance from the left edge of the screen to the first window.",
+      "type": "textfield",
+      "required": false,
+      "default": "40"
+    },
+    {
+      "name": "startY",
+      "title": "Top Inset (px)",
+      "description": "Distance from the top of the screen to the first window.",
+      "type": "textfield",
+      "required": false,
+      "default": "60"
+    },
+    {
+      "name": "rightMargin",
+      "title": "Right Margin (px)",
+      "description": "Empty space kept to the right of the last window.",
+      "type": "textfield",
+      "required": false,
+      "default": "20"
+    },
+    {
+      "name": "bottomMargin",
+      "title": "Bottom Margin (px)",
+      "description": "Empty space kept below the last window.",
+      "type": "textfield",
+      "required": false,
+      "default": "40"
+    },
+    {
+      "name": "minWidth",
+      "title": "Minimum Window Width (px)",
+      "description": "Each window will be at least this wide.",
+      "type": "textfield",
+      "required": false,
+      "default": "600"
+    },
+    {
+      "name": "minHeight",
+      "title": "Minimum Window Height (px)",
+      "description": "Each window will be at least this tall.",
+      "type": "textfield",
+      "required": false,
+      "default": "400"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.83.1",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "^20.8.10",
+    "@types/react": "^18.3.3",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/coderberry/raycast-window-cascade.git"
+  },
+  "homepage": "https://github.com/coderberry/raycast-window-cascade"
+}
